@@ -22,7 +22,7 @@
 - Checks the bot's `Manage Roles` permission and role hierarchy before assigning; if the role cannot be assigned, it logs a warning and skips the member
 - `/autorole` slash command (admins with `Manage Roles` only) to check the configuration and whether the role can be assigned
 - Requests only the gateway intents it needs (`guilds` + `members`)
-- Modern structure built on `commands.Bot`, `setup_hook()`, cogs and app commands
+- Built on `commands.Bot`, `setup_hook()`, cogs and app commands
 
 ## Project Structure
 
